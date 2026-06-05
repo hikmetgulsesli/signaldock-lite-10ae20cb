@@ -1,0 +1,20 @@
+[
+  {
+    "screenId": "ac77f41d680946cba2489fdc8cb2b218",
+    "name": "Gameplay - SignalDock Lite",
+    "type": "game",
+    "description": "Gameplay - SignalDock Lite screen",
+    "surfaceIds": [
+      "SURF_GAMEPLAY"
+    ]
+  },
+  {
+    "screenId": "32e19e5cfaec4799851f28cc80ecbbe8",
+    "name": "Game Settings - SignalDock Lite",
+    "type": "settings",
+    "description": "Game Settings - SignalDock Lite screen",
+    "surfaceIds": [
+      "SURF_GAME_SETTINGS"
+    ]
+  }
+]

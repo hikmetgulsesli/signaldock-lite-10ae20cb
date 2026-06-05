@@ -1,0 +1,582 @@
+{
+  "generatedAt": "2026-06-05T08:29:36.775Z",
+  "screenCount": 2,
+  "screens": {
+    "32e19e5cfaec4799851f28cc80ecbbe8": {
+      "screenId": "32e19e5cfaec4799851f28cc80ecbbe8",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "section",
+          "layout": "block",
+          "classes": [
+            "mb-6"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "section",
+          "layout": "block",
+          "classes": [
+            "mb-6"
+          ],
+          "childCount": 7
+        },
+        {
+          "tag": "section",
+          "layout": "block",
+          "classes": [
+            "mb-8"
+          ],
+          "childCount": 4
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "ESC",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-2",
+            "font-label-mono",
+            "text-label-mono"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Return to Gameplay",
+          "classes": [
+            "flex-1",
+            "bg-surface-container",
+            "border",
+            "border-primary",
+            "text-primary",
+            "font-label-mono",
+            "text-label-mono",
+            "uppercase",
+            "py-3",
+            "px-6",
+            "rounded",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "hover:shadow-[0_0_20px_rgba(142,213,255,0.4)]",
+            "transition-all",
+            "duration-200",
+            "active:scale-95"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Save Preferences",
+          "classes": [
+            "flex-1",
+            "bg-primary",
+            "text-on-primary",
+            "font-label-mono",
+            "text-label-mono",
+            "uppercase",
+            "py-3",
+            "px-6",
+            "rounded",
+            "hover:bg-primary-container",
+            "hover:shadow-[0_0_20px_rgba(56,189,248,0.5)]",
+            "transition-all",
+            "duration-200",
+            "active:scale-95",
+            "border",
+            "border-transparent"
+          ],
+          "icon": null,
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "Reset to Defaults",
+          "classes": [
+            "text-on-surface-variant",
+            "text-sm",
+            "hover:text-error",
+            "transition-colors",
+            "mt-4",
+            "self-center",
+            "font-label-mono",
+            "uppercase",
+            "tracking-wider",
+            "text-[12px]",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "range",
+          "label": "speed-slider",
+          "placeholder": "",
+          "name": "speed-slider",
+          "classes": [
+            "w-full"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "toggle",
+          "placeholder": "",
+          "name": "toggle",
+          "classes": [
+            "toggle-checkbox",
+            "absolute",
+            "block",
+            "w-6",
+            "h-6",
+            "rounded-full",
+            "bg-surface",
+            "border-4",
+            "appearance-none",
+            "cursor-pointer",
+            "z-10",
+            "transition-transform",
+            "duration-200",
+            "ease-in-out",
+            "border-surface-container-highest"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "close",
+        "volume_up",
+        "music_note",
+        "restart_alt"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed": "#ffd8e7",
+        "secondary-container": "#85145a",
+        "on-tertiary": "#003919",
+        "on-error-container": "#ffdad6",
+        "tertiary": "#54e788",
+        "primary-fixed-dim": "#7bd0ff",
+        "surface-tint": "#7bd0ff",
+        "surface-dim": "#0b1326",
+        "error": "#ffb4ab",
+        "surface-container-high": "#222a3d",
+        "tertiary-fixed-dim": "#4de082",
+        "background": "#0b1326",
+        "secondary-fixed-dim": "#ffafd3",
+        "on-surface": "#dae2fd",
+        "on-tertiary-fixed": "#00210c",
+        "on-secondary-fixed-variant": "#85145a",
+        "on-secondary-container": "#ff93c8",
+        "surface-container-lowest": "#060e20",
+        "secondary": "#ffafd3",
+        "surface-container": "#171f33",
+        "on-background": "#dae2fd",
+        "outline": "#87929a",
+        "tertiary-container": "#2fca6f",
+        "surface-container-low": "#131b2e",
+        "primary": "#8ed5ff",
+        "outline-variant": "#3e484f",
+        "surface-container-highest": "#2d3449",
+        "on-secondary": "#620040",
+        "primary-fixed": "#c4e7ff",
+        "on-error": "#690005",
+        "surface-variant": "#2d3449",
+        "on-surface-variant": "#bdc8d1",
+        "inverse-on-surface": "#283044",
+        "error-container": "#93000a",
+        "inverse-primary": "#00668a",
+        "on-primary": "#00354a",
+        "surface-bright": "#31394d",
+        "on-primary-fixed": "#001e2c",
+        "inverse-surface": "#dae2fd",
+        "on-tertiary-fixed-variant": "#005227",
+        "on-secondary-fixed": "#3d0026",
+        "tertiary-fixed": "#6dfe9c",
+        "on-primary-container": "#004965",
+        "primary-container": "#38bdf8",
+        "surface": "#0b1326",
+        "on-primary-fixed-variant": "#004c69",
+        "on-tertiary-container": "#004f25"
+      },
+      "fonts": [
+        "Inter",
+        "Lexend",
+        "Space Mono",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "ESC",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Return to Gameplay",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Save Preferences",
+          "icon": null,
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "Reset to Defaults",
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "input",
+          "label": "speed-slider",
+          "type": "range",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "toggle",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Game Settings - SignalDock Lite"
+    },
+    "ac77f41d680946cba2489fdc8cb2b218": {
+      "screenId": "ac77f41d680946cba2489fdc8cb2b218",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "w-full",
+            "backdrop-blur-xl",
+            "bg-surface/30",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-hud-padding",
+            "py-unit"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "w-full",
+            "h-full",
+            "relative",
+            "z-10",
+            "flex",
+            "justify-center",
+            "items-end",
+            "pb-[100px]",
+            "md:pb-[80px]"
+          ],
+          "childCount": 14
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "md:hidden",
+            "fixed",
+            "bottom-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "px-gutter"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Start Simulation",
+          "classes": [
+            "relative",
+            "overflow-hidden",
+            "group",
+            "border",
+            "border-primary",
+            "bg-primary/10",
+            "hover:bg-primary",
+            "text-primary",
+            "hover:text-on-primary",
+            "shadow-[0_0_15px_theme('colors.primary')]",
+            "hover:shadow-[0_0_30px_theme('colors.primary')]",
+            "transition-all",
+            "duration-300",
+            "rounded",
+            "px-8",
+            "py-4",
+            "font-label-mono",
+            "text-label-mono",
+            "uppercase",
+            "tracking-widest",
+            "outline-none",
+            "focus:ring-2",
+            "ring-primary",
+            "ring-offset-2",
+            "ring-offset-background"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Pause Game",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary-container",
+            "transition-colors",
+            "active:scale-95",
+            "duration-100",
+            "p-2",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded",
+            "hover:bg-surface-variant/30"
+          ],
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Settings",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary-container",
+            "transition-colors",
+            "active:scale-95",
+            "duration-100",
+            "p-2",
+            "flex",
+            "items-center",
+            "justify-center",
+            "rounded",
+            "hover:bg-surface-variant/30"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/settings",
+          "expectedRoute": "/settings",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Restart Level",
+          "classes": [
+            "backdrop-blur-md",
+            "bg-surface-container-high/40",
+            "border",
+            "border-outline-variant/30",
+            "rounded",
+            "p-2",
+            "hover:border-primary/50",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-all",
+            "active:scale-95",
+            "shadow-lg",
+            "shadow-black/20",
+            "group"
+          ],
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "p-2",
+            "hover:bg-surface-variant/50",
+            "active:scale-90",
+            "transition-transform",
+            "rounded-lg",
+            "w-20"
+          ],
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "pause",
+        "settings",
+        "restart_alt"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "secondary-fixed": "#ffd8e7",
+        "secondary-container": "#85145a",
+        "on-tertiary": "#003919",
+        "on-error-container": "#ffdad6",
+        "tertiary": "#54e788",
+        "primary-fixed-dim": "#7bd0ff",
+        "surface-tint": "#7bd0ff",
+        "surface-dim": "#0b1326",
+        "error": "#ffb4ab",
+        "surface-container-high": "#222a3d",
+        "tertiary-fixed-dim": "#4de082",
+        "background": "#0b1326",
+        "secondary-fixed-dim": "#ffafd3",
+        "on-surface": "#dae2fd",
+        "on-tertiary-fixed": "#00210c",
+        "on-secondary-fixed-variant": "#85145a",
+        "on-secondary-container": "#ff93c8",
+        "surface-container-lowest": "#060e20",
+        "secondary": "#ffafd3",
+        "surface-container": "#171f33",
+        "on-background": "#dae2fd",
+        "outline": "#87929a",
+        "tertiary-container": "#2fca6f",
+        "surface-container-low": "#131b2e",
+        "primary": "#8ed5ff",
+        "outline-variant": "#3e484f",
+        "surface-container-highest": "#2d3449",
+        "on-secondary": "#620040",
+        "primary-fixed": "#c4e7ff",
+        "on-error": "#690005",
+        "surface-variant": "#2d3449",
+        "on-surface-variant": "#bdc8d1",
+        "inverse-on-surface": "#283044",
+        "error-container": "#93000a",
+        "inverse-primary": "#00668a",
+        "on-primary": "#00354a",
+        "surface-bright": "#31394d",
+        "on-primary-fixed": "#001e2c",
+        "inverse-surface": "#dae2fd",
+        "on-tertiary-fixed-variant": "#005227",
+        "on-secondary-fixed": "#3d0026",
+        "tertiary-fixed": "#6dfe9c",
+        "on-primary-container": "#004965",
+        "primary-container": "#38bdf8",
+        "surface": "#0b1326",
+        "on-primary-fixed-variant": "#004c69",
+        "on-tertiary-container": "#004f25"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "Lexend",
+        "Space Mono"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "8"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "Start Simulation",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Pause Game",
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Settings",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "/settings",
+          "expectedBehavior": "navigate:/settings"
+        },
+        {
+          "kind": "button",
+          "label": "Restart Level",
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "settings",
+          "icon": "settings",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "icon": "pause",
+          "active": true
+        }
+      ],
+      "title": "Gameplay - SignalDock Lite"
+    }
+  }
+}

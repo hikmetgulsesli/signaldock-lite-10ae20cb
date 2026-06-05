@@ -1,0 +1,24 @@
+[
+  {
+    "screenId": "ac77f41d680946cba2489fdc8cb2b218",
+    "title": "Gameplay - SignalDock Lite",
+    "htmlFile": "ac77f41d680946cba2489fdc8cb2b218.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2VlMTNiNTRkYmEyZDRjYzlhZGM0YWIzOTExNWE3MGFkEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM1MDcwODI0NjI5NTA3OTk0NDEy&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/signaldock-lite-10ae20cb/stitch/ac77f41d680946cba2489fdc8cb2b218.html",
+    "surfaceIds": [
+      "SURF_GAMEPLAY"
+    ]
+  },
+  {
+    "screenId": "32e19e5cfaec4799851f28cc80ecbbe8",
+    "title": "Game Settings - SignalDock Lite",
+    "htmlFile": "32e19e5cfaec4799851f28cc80ecbbe8.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2U1ZmY0YTAyYTljNTRmNWM4NzNhN2M2ODVmM2M0YjcyEgsSBxCN19Wi9xcYAZIBIwoKcHJvamVjdF9pZBIVQhM1MDcwODI0NjI5NTA3OTk0NDEy&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/signaldock-lite-10ae20cb/stitch/32e19e5cfaec4799851f28cc80ecbbe8.html",
+    "surfaceIds": [
+      "SURF_GAME_SETTINGS"
+    ]
+  }
+]
