@@ -1,0 +1,84 @@
+[
+  {
+    "screenId": "ac77f41d680946cba2489fdc8cb2b218",
+    "title": "Gameplay - SignalDock Lite",
+    "componentName": "GameplaySignaldockLite",
+    "file": "src/screens/GameplaySignaldockLite.tsx",
+    "buttons": 6,
+    "inputs": 0,
+    "links": 0,
+    "actions": [
+      {
+        "id": "start-simulation-1",
+        "kind": "button",
+        "label": "Start Simulation",
+        "index": 0
+      },
+      {
+        "id": "pause-game-2",
+        "kind": "button",
+        "label": "Pause Game",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "button",
+        "label": "Settings",
+        "index": 2
+      },
+      {
+        "id": "restart-level-4",
+        "kind": "button",
+        "label": "Restart Level",
+        "index": 3
+      },
+      {
+        "id": "settings-5",
+        "kind": "button",
+        "label": "Settings",
+        "index": 4
+      },
+      {
+        "id": "pause-6",
+        "kind": "button",
+        "label": "Pause",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "32e19e5cfaec4799851f28cc80ecbbe8",
+    "title": "Game Settings - SignalDock Lite",
+    "componentName": "GameSettingsSignaldockLite",
+    "file": "src/screens/GameSettingsSignaldockLite.tsx",
+    "buttons": 4,
+    "inputs": 3,
+    "links": 0,
+    "actions": [
+      {
+        "id": "esc-1",
+        "kind": "button",
+        "label": "ESC",
+        "index": 0
+      },
+      {
+        "id": "return-to-gameplay-2",
+        "kind": "button",
+        "label": "Return to Gameplay",
+        "index": 1
+      },
+      {
+        "id": "save-preferences-3",
+        "kind": "button",
+        "label": "Save Preferences",
+        "index": 2
+      },
+      {
+        "id": "reset-to-defaults-4",
+        "kind": "button",
+        "label": "Reset to Defaults",
+        "index": 3
+      }
+    ]
+  }
+]
