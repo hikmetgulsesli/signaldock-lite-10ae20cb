@@ -1,0 +1,169 @@
+[
+  {
+    "screenId": "ac77f41d680946cba2489fdc8cb2b218",
+    "screenTitle": "Gameplay - SignalDock Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Start Simulation",
+        "line": 120
+      },
+      {
+        "type": "button",
+        "label": "Pause Game",
+        "line": 133
+      },
+      {
+        "type": "button",
+        "label": "Settings",
+        "line": 136
+      },
+      {
+        "type": "button",
+        "label": "Restart Level",
+        "line": 173
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 219
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Start Simulation",
+        "line": 120
+      },
+      {
+        "type": "button",
+        "label": "Pause Game",
+        "line": 133
+      },
+      {
+        "type": "button",
+        "label": "Settings",
+        "line": 136
+      },
+      {
+        "type": "button",
+        "label": "Restart Level",
+        "line": 173
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 215
+      },
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 219
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 6,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "32e19e5cfaec4799851f28cc80ecbbe8",
+    "screenTitle": "Game Settings - SignalDock Lite",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "ESC",
+        "line": 225
+      },
+      {
+        "type": "button",
+        "label": "Return to Gameplay",
+        "line": 295
+      },
+      {
+        "type": "button",
+        "label": "Save Preferences",
+        "line": 298
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 302
+      },
+      {
+        "type": "input",
+        "label": "range",
+        "inputType": "range",
+        "line": 237
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 257
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 268
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "ESC",
+        "line": 225
+      },
+      {
+        "type": "button",
+        "label": "Return to Gameplay",
+        "line": 295
+      },
+      {
+        "type": "button",
+        "label": "Save Preferences",
+        "line": 298
+      },
+      {
+        "type": "button",
+        "label": "Reset to Defaults",
+        "line": 302
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "range",
+        "inputType": "range",
+        "line": 237
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 257
+      },
+      {
+        "type": "input",
+        "label": "checkbox",
+        "inputType": "checkbox",
+        "line": 268
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 7,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
